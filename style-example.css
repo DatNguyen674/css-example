@@ -1,0 +1,83 @@
+/* Figure 9.17 – Basic page styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Figure 9.18 – Header styling */
+#header {
+    background-color: #004;
+    color: white;
+    padding: 1em;
+    text-align: center;
+}
+
+/* Figure 9.19 – Navigation bar */
+#nav {
+    background-color: #ddd;
+    padding: 0.5em;
+}
+
+#nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+#nav ul li {
+    display: inline;
+    margin-right: 1em;
+}
+
+#nav ul li a {
+    text-decoration: none;
+    color: #004;
+}
+
+/* Figure 9.20 – Side navigation (from your PDF) */
+#nav2 {
+    position: fixed;
+    float: left;
+    width: 7em;
+    top: 10em;
+}
+
+#nav2 h2 {
+    display: none;
+}
+
+#nav2 ul {
+    list-style-type: none;
+}
+
+#nav2 ul li a {
+    display: block;
+    width: 100%;
+    padding: 0.25em 0 0.25em 1em;
+    background-color: #004;
+    border-bottom: 1px solid #eee;
+    color: #fff;
+    text-decoration: none;
+}
+
+#nav2 a:hover {
+    background-color: #777;
+}
+
+/* Figure 9.21 – Main content */
+#content {
+    margin-left: 10em;
+    padding: 1em;
+}
+
+/* Figure 9.22 – Footer */
+#footer {
+    background-color: #004;
+    color: white;
+    text-align: center;
+    padding: 0.5em;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
